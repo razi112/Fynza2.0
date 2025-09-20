@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fynza</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="shortcut icon" href="4901e22eac36f8e5b0e2c92f33920bd6.jpg" type="image/x-icon">
+</head>
+<body>
+    <div id="game-container">
+        <header>
+            <h1 class="fynza-title">Fynza</h1>
+        </header>
+
+        <main>
+            <div id="game-area">
+                <div id="timer-display" class="game-stat">Time: <span id="time">60</span>s</div>
+                <div id="score-display" class="game-stat">Score: <span id="score">0</span></div>
+                <div id="word-display-container">
+                    <div id="word-display"></div>
+                </div>
+                <input type="text" id="text-input" autofocus autocomplete="off" placeholder="Start typing...">
+                <button id="start-button" class="action-button">Start Game</button>
+            </div>
+        </main>
+
+        <footer>
+            <p>&copy; 2023 Fynza. All rights reserved.</p>
+            <p>&copy; 2023 created by Razi.</p>
+        </footer>
+    </div>
+
+    <div class="bubbles-background"></div>
+
+    <script src="script.js"></script>
+</body>
+</html>
